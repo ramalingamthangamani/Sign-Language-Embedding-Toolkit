@@ -1,0 +1,25 @@
+# Ignore dataset and large folders
+
+dataset/
+extracted_pose/
+extracted_pose_full/
+input_video/
+models/
+normalized_pose/
+organized_dataset_full/
+outputs/
+llm/
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+*.env
+*.venv
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
